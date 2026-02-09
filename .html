@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Singh Watch Store</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<!-- HEADER -->
+<header class="header">
+  <div class="header-left">
+    <span class="menu">☰</span>
+    <span class="logo">AS</span>
+    <small>THE WATCH GALLERY</small>
+  </div>
+  <div class="header-right">
+    <a href="./search.html" >🔍</a>
+    <span>♡</span>
+    <span>👜</span>
+  </div>
+</header>
+<!-- Add booton to sawap jav script up button -->
+
+  <script>
+  const cards = document.getElementById("cards");
+  let offset = 0;
+
+  function slideLeft() {
+    offset += 250;
+    cards.style.transform = `translateX(${offset}px)`;
+  }
+
+  function slideRight() {
+    offset -= 250;
+    cards.style.transform = `translateX(${offset}px)`;
+  }
+</script>
+<script>
+  function toggleItem(item) {
+    item.classList.toggle("active");
+  }
+</script>
+<!-- category-nav -->
+ +
+<nav class="category-nav">
+  <a  href="./HOME.html" class="active"> HOME</a>
+  <a href="./ALL.html">ALL</a>
+  <a href="./MEN.html">MEN</a>
+  <a href="./WOMEN.html">WOMEN</a>
+  <a href="./OFFERS.html">OFFERS</a>
+</nav>
+<!-- TOP BANNER SECTION -->
+<section class="top-banner">
+  <div class="banner-content">
+    <div class="banner-text">
+      <h1 class="grand">GRAND LAUNCH COLLECTION</h1>
+      <p class="line">Explore premium watches for Every  Style</p>
+      <div class="bank">STUDENT SPECIAL OFFERS AVILABLE</div>
+      <p class="emi">Save More on Your First Order</p>
+    </div>
+
+  </div>
+</section>
+<!-- LOWER SETIONN -->
+<section class="anniversary">
+  <div class="ann-left">
+    <h1>MORE THAN A WATCH</h1>
+    <p class="years">It's Your Everyday statement</p>
+
+  </div>
+  <div class="ann-right">
+    <p class="upto">UP TO</p>
+    <h1>40<span>%</span></h1>
+    <p class="off">OFF</p>
+  </div>
+</section>
+<!-- lower meddle -->
+ <div class="lower-middle">
+  <div class="slider-wrapper" id="slideBox">
+
+
+  <button class="arrow right" onclick="slideLeft()">&#10094;</button>
+
+
+  <div class="slider-viewport">
+    <div class="card">
+
+
+      <div class="image-card">
+    <img src="watch3.jpg" alt="watch">
+      <h4>Luxury Watch</h4>
+      <p class="price">₹1999999.99</p>
+    </div>
+   <!-- <div class="slide">
+    <img src="watch4.jpg" alt="watch">
+      <h4>Smart Watch</h4>
+      <p class="price">$299.99</p>
+    </div>
+  <div class="slide">
+     <img src="watch5.jpg" alt="watch">
+      <h4>Classic Watch</h4>
+      <p class="price">$149.99</p>
+    </div>
+  <div class="slide">
+    <img src="watch6.jpg" alt="watch">
+      <h4>Sport Watch</h4>
+      <p class="price">$249.99</p>
+    </div>
+  </div> -->
+  <!-- <div class="slide1">
+    <img src="watch7.jpg" alt="watch">
+      <h4>Designer Watch</h4>
+      <p class="price">$399.99</p>
+    </div>
+  <div class="image-card">
+    <img src="watch8.jpg" alt="watch">
+      <h4>Classic Watch</h4>
+      <p class="price">$199.99</p>
+    </div>
+  </div>
+  <div class="slide1">
+    <img src="watch10.jpg" alt="watch">
+      <h4>Minimalist Watch</h4>
+      <p class="price">$179.99</p>
+    </div>
+  <div class="slide1">
+    <img src="watch11.jpg" alt="watch">
+      <h4>Classic Watch</h4>
+      <p class="price">$199.99</p>
+  </div>
+  <div class="slide1">
+    <img src="watch12.jpg" alt="watch">
+      <h4>Classic Watch</h4>
+      <p class="price">$199.99</p>
+  </div>
+  <div class="slide1">
+  <img src="watch13.jpg" alt="watch">
+      <h4>Classic Watch</h4>
+      <p class="price">$199.99</p>
+    </div> -->
+  <!-- <div class="image-card">
+    <img src="watch14.jpg" alt="watch">
+      <h4>Classic Watch</h4>
+      <p class="price">$199.99</p>
+    </div> -->
+</div>
+</div>
+  <button class="arrow left" onclick="slideright()">&#10095;</button>
+ </div>
+<p class="tag">FEATURED</p>
+    <h1>DISCOVER THE EXCLUSIVE COLLECTION</h1>
+    <p class="desc">Find the perfect watch to match your style and personality</p>
+    <button class="explore-btn">Explore</button>
+  </div>
+  <!-- men and women section -->
+   <div class="most-loved">
+  <h2>MOST LOVED WATCHES</h2>
+
+  <div class="tabs">
+    <div class="active"><a href="./MEN.html">MEN</a></div>
+    <div class="active"><a href="./WOMEN.html">WOMEN</a></span>
+  </div>
+</div>
+</div>
+<!-- small box  -->
+<div class="brands-section">
+  <h2>45+ INTERNATIONAL BRANDS</h2>
+  <p>ONE TRUSTED DESTINATION</p>
+  <div class="brands-grid">
+    <div class="brand-box"><a href="https://www.rolex.com/" target="_blank">ROLEX</a></div>
+    <div class="brand-box"><a href="https://www.omega.com/" target="_blank">OMEGA</a></div>
+    <div class="brand-box"><a href="https://www.patek.com/" target="_blank">PATEKPHILIPPE</a></div>
+    <div class="brand-box"><a href="https://www.tagheuer.com/" target="_blank">TAG HEUER</a></div>
+    <div class="brand-box"><a href="https://www.breitling.com/" target="_blank">BREITLING</a></div>
+    <div class="brand-box"><a href="https://www.audemarspiguet.com/" target="_blank">AUDEMARS PIGUET</a></div>
+    <div class="brand-box"><a href="https://www.iwc.com/" target="_blank">IWC SCHAFFHAUSEN</a></div>
+    <div class="brand-box"><a href="https://www.hublot.com/" target="_blank">HUBLOT</a></div>
+    <div class="brand-box"><a href="https://www.longines.com/" target="_blank">LONGINES</a></div>
+    <div class="brand-box"><a href="https://www.tissot.com/" target="_blank">TISSOT</a></div>
+    <div class="brand-box"><a href="https://www.seiko.com/" target="_blank">SEIKO</a></div>
+    <div class="brand-box"><a href="https://www.casio.com/" target="_blank">CASIO</a></div>
+    <div class="brand-box"><a href="https://www.citizenwatch.com/" target="_blank">CITIZEN</a></div>
+    <div class="brand-box"><a href="https://www.fossil.com/" target="_blank">FOSSIL</a></div>
+    <div class="brand-box"><a href="https://www.danielwellington.com/" target="_blank">DAINEL WELLINGTON</a></div>
+    <div class="brand-box"><a href="https://www.movado.com/" target="_blank">MOVADO</a></div>
+    <div class="brand-box"><a href="https://www.apple.com/watch/" target="_blank">APPLE</a></div>
+    <div class="brand-box"><a href="https://www.breguet.com/" target="_blank">BREGUET</a></div>
+    <div class="brand-box"><a href="https://www.samsung.com/watches/" target="_blank">SAMSUNG</a></div>
+  </div>
+</div>
+<!-- footer sectionn -->
+ <footer class="footer">
+
+  <div class="footer-item" onclick="toggleItem(this)">
+    <div class="title">
+      <span>KNOW AS THE WATCH GALLERY</span>
+      <span class="arrow">›</span>
+    </div>
+    <div class="content">
+      <p>About Us</p>
+      <p>Our Stores</p>
+      <p>Careers</p>
+    </div>
+  </div>
+
+  <div class="footer-item" onclick="toggleItem(this)">
+    <div class="title">
+      <span>TERMS & CONDITIONS</span>
+      <span class="arrow">›</span>
+    </div>
+    <div class="content">
+      <p>Privacy Policy</p>
+      <p>Return Policy</p>
+    </div>
+  </div>
+
+  <div class="footer-item" onclick="toggleItem(this)">
+    <div class="title">
+      <span>CONTACT US</span>
+      <span class="arrow">›</span>
+    </div>
+    <div class="content">
+      <p>Email: support@asthewatchgallery.com</p>
+      <p>Phone: 1800-000-000</p>
+    </div>
+  </div>
+
+  <div class="footer-item" onclick="toggleItem(this)">
+    <div class="title">
+      <span>FOLLOW US</span>
+      <span class="arrow">›</span>
+    </div>
+    <div class="content">
+      <p>Instagram</p>
+      <p>Facebook</p>
+      <p>Twitter</p>
+    </div>
+  </div>
+
+  <div class="footer-item" onclick="toggleItem(this)">
+    <div class="title">
+      <span>SUPPORT AND SERVICES</span>
+      <span class="arrow">›</span>
+    </div>
+    <div class="content">
+      <p>Warranty</p>
+      <p>Service Centers</p>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    © 2026- AS THE WATCH GALLERY. All Rights Reserved. AMAN SINGH Company Limited.
+  </div>
+
+</footer>
+
+</body>
+</html>

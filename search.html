@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Watch Landing Page</title>
+
+    <style>
+        /* RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Georgia", serif;
+}
+
+body {
+  background:rgba(248, 86, 231, 0.3); /* Royal Brown Theme */
+  overflow: hidden;
+}
+
+/* HERO SECTION */
+.hero {
+  width: 100%;
+  height: 100vh;
+  position: relative;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* ✅ UPDATED LEFT SHAPE (Full Height + Gap) */
+.left-shape {
+  position: absolute;
+  width: 42%;
+  height: 100vh;
+  background: black;
+
+  left: 0;
+  top: 0;
+
+  border-radius: 0 400px 400px 0;
+}
+
+/* ✅ UPDATED RIGHT SHAPE (Full Height + Gap) */
+.right-shape {
+  position: absolute;
+  width: 42%;
+  height: 100vh;
+  background: black;
+
+  right: 0;
+  top: 0;
+
+  border-radius: 400px 0 0 400px;
+}
+
+/* TEXT CONTENT */
+.content {
+  position: absolute;
+  left: 90px;
+  z-index: 10;
+}
+
+.content h1 {
+  font-size: 65px;
+  font-weight: bold;
+  color: white;
+}
+
+.content h2 {
+  font-size: 42px;
+  font-weight: 300;
+  color: transparent;
+  -webkit-text-stroke: 1px white;
+  margin-top: 5px;
+}
+
+.price {
+  margin-top: 15px;
+  font-size: 18px;
+  color: white;
+}
+
+/* EXPLORE BUTTON */
+.explore-btn {
+  margin-top: 30px;
+  display: inline-block;
+  text-decoration: none;
+  font-size: 14px;
+  color: white;
+  letter-spacing: 1px;
+}
+
+/* WATCH CENTER */
+.watch {
+  z-index: 20;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.watch img {
+  width: 420px;
+  max-width: 90%;
+  height: auto;
+  display: block;
+  margin: o auto;
+  filter: drop-shadow(0px 15px 30px rgba(0, 0, 0, 0.7));
+}
+
+/* CART BUTTON */
+.cart-btn {
+  margin-top: 25px;
+  padding: 12px 35px;
+  border: none;
+  border-radius: 25px;
+  cursor: pointer;
+  font-size: 14px;
+  transition: 0.3;
+}
+.cart-btn:hover{
+    background: black;
+    color: white;
+}
+
+/* PREVIEW BOX */
+.preview {
+  position: absolute;
+  right: 100px;
+  z-index: 25;
+
+  padding: 20px;
+  border-radius: 20px;
+
+  border: 1px solid rgba(255, 255, 255, 0.4);
+  background: rgba(255, 255, 255, 0.08);
+}
+
+.preview img {
+  width: 180px;
+}
+
+/* RESPONSIVE DESIGN */
+@media (max-width: 768px) {
+
+  .content {
+    left: 20px;
+  }
+
+  .content h1 {
+    font-size: 45px;
+  }
+
+  .content h2 {
+    font-size: 30px;
+  }
+
+  .watch img {
+    width: 200px;
+  }
+
+  .preview {
+    right: 20px;
+    padding: 10px;
+  }
+
+  /* Mobile Shapes Adjust */
+  .left-shape,
+  .right-shape {
+    width: 48%;
+    border-radius: 0;
+  }
+}
+
+    </style>
+</head>
+
+<body>
+
+    <section class="hero">
+        <div class="left-shape"></div>
+            <div class="content">
+                <h1>Ultra white</h1>
+                <h2>Precision Limited</h2>
+                <p class="price">$9,700.00</p>
+                <a href="#" class="explore-btn">EXPLORE ↓</a>
+            </div>
+        </div>
+        <div class="watch">
+            <img src="watch.png" alt="Watch">
+            <button class="cart-btn">Add to cart</button>
+        </div>
+        <div class="right-shape"></div>
+            <div class="preview">
+                <img src="watch2.png" alt="Preview Watch">
+            </div>
+        </div>
+    </section>
+
+</body>
+
+</html>

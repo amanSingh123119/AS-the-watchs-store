@@ -1,0 +1,461 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>50 Products</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="header">
+  <div class="header-left">
+    <span class="menu">☰</span>
+    <span class="logo">AS</span>
+    <small>THE WATCH GALLERY</small>
+  </div>
+  <div class="header-right">
+    <a href="./search" >🔍</a>
+    <span>♡</span>
+    <span>👜</span>
+  </div>
+</header>
+<!-- Add booton to sawap jav script up button -->
+
+  <script>
+  const cards = document.getElementById("cards");
+  let offset = 0;
+
+  function slideLeft() {
+    offset += 250;
+    cards.style.transform = `translateX(${offset}px)`;
+  }
+
+  function slideRight() {
+    offset -= 250;
+    cards.style.transform = `translateX(${offset}px)`;
+  }
+</script>
+<script>
+  function toggleItem(item) {
+    item.classList.toggle("active");
+  }
+</script>
+<!-- category-nav -->
+<nav class="category-nav">
+  <a  href="./.html" class="active"> HOME</a>
+  <a href="./ALL.html">ALL</a>
+  <a href="./MEN.html">MEN</a>
+  <a href="./WOMEN.html">WOMEN</a>
+  <a href="./OFFERS.html">OFFERS</a>
+</nav>
+  
+    <!-- section viideo -->
+    <section class="hero">
+
+  <!-- Background video -->
+  <video autoplay muted loop playsinline>
+    <source src="bg-video.mp4.mp4" type="video/mp4">
+    Your browser does not support video.
+  </video>
+
+  <!-- Text over video -->
+  <div class="hero-content">
+    <h1>Premium watches for men and women</h1>
+    <p>Discover timeless style & modern design</p>
+    <button>Shop Now</button>
+  </div>
+
+</section>
+
+<h2 style="padding:15px;">Product Listing</h2>
+
+<div class="product-grid">
+  <div class="product-card">
+    <img src="img (1).avif" alt="">
+    <h4>Titan Men's Watch</h4>
+    <p class="price">₹4,795 <span>₹6,395</span></p>
+    <p class="info">25% off</p>
+  </div>
+
+  <div class="product-card">
+    <img src="img (2).avif" alt="">
+    <h4>Titan Quartz Watch</h4>
+    <p class="price">₹1,695 <span>₹1,995</span></p>
+    <p class="info">15% off</p>
+  </div>
+
+  <div class="product-card">
+    <img src="img (3).avif" alt="">
+    <h4>Fossil Chronograph Watch</h4>
+    <p class="price">₹7,495 <span>₹9,995</span></p>
+    <p class="info">25% off</p> 
+  </div>
+
+  <div class="product-card">
+    <img src="img (4).avif" alt="">
+    <h4>Casio Digital Watch</h4>
+    <p class="price">₹2,195 <span>₹2,995</span></p>
+    <p class="info">27% off</p>
+  </div>
+
+  <div class="product-card">
+    <img src="img (5).avif" alt="">
+    <h4>Seiko Automatic Watch</h4>
+    <p class="price">₹12,495 <span>₹15,995</span></p>
+    <p class="info">22% off</p>
+  </div>
+
+  <div class="product-card">
+    <img src="img (6).avif" alt="">
+    <h4>Citizen Eco-Drive Watch</h4>
+    <p class="price">₹9,995 <span>₹12,995</span></p>
+    <p class="info">23% off</p>
+  </div>
+
+  <div class="product-card">
+    <img src="img (7).avif" alt="">
+    <h4>Swatch Analog Watch</h4>
+    <p class="price">₹3,495 <span>₹4,495</span></p>
+    <p class="info">22% off</p>
+  </div>
+
+  <div class="product-card">
+    <img src="img (8).avif" alt="">
+    <h4>Timex Expedition Watch</h4>
+    <p class="price">₹2,995 <span>₹3,995</span></p>
+    <p class="info">25% off</p>
+  </div>
+
+  <div class="product-card">
+    <img src="img (9).avif" alt="">
+    <h4>Rolex Submariner Watch</h4>
+    <p class="price">₹5,95,000 <span>₹6,50,000</span></p>
+    <p class="info">8% off</p>
+    </div>
+
+    <div class="product-card">
+    <img src="img (10).avif" alt="">    
+    <h4>Omega Seamaster Watch</h4>
+    <p class="price">₹4,50,000 <span>₹5,50,000</span></p>
+    <p class="info">18% off</p>
+  </div>
+
+  <div class="product-card">
+    <img src="img (11).avif" alt="">
+    <h4>Tag Heuer Carrera Watch</h4>
+    <p class="price">₹3,75,000 <span>₹4,25,000</span></p>
+    <p class="info">12% off</p>
+  </div>
+
+  <div class="product-card">
+    <img src="img (12).avif" alt="">
+    <h4>Breitling Navitimer Watch</h4>
+    <p class="price">₹6,25,000 <span>₹7,00,000</span></p>
+    <p class="info">10% off</p>
+  </div>
+
+  <div class="product-card">
+    <img src="img (13).avif" alt="">
+    <h4>Hublot Big Bang Watch</h4>
+    <p class="price">₹8,50,000 <span>₹9,50,000</span></p>
+    <p class="info">11% off</p>
+  </div>
+
+  <div class="product-card">
+    <img src="img (14).avif" alt="">
+    <h4>Audemars Piguet Royal Oak Watch</h4>
+    <p class="price">₹15,00,000 <span>₹17,00,000</span></p>
+    <p class="info">12% off</p>
+  </div> 
+
+  <div class="product-card">
+    <img src="img (15).avif" alt="">
+    <h4>Panerai Luminor Watch</h4>
+    <p class="price">₹7,75,000 <span>₹8,50,000</span></p>
+    <p class="info">9% off</p>
+  </div>
+
+  <div class="product-card">
+    <img src="img (16).avif" alt="">
+    <h4>Jaeger-LeCoultre Reverso Watch</h4>
+    <p class="price">₹12,50,000 <span>₹14,00,000</span></p>
+    <p class="info">10% off</p>
+  </div>
+
+  <div class="product-card">
+    <img src="img (17).avif" alt="">
+    <h4>Vacheron Constantin Patrimony Watch</h4>
+    <p class="price">₹20,00,000 <span>₹22,50,000</span></p>
+    <p class="info">11% off</p>
+  </div>
+
+  <div class="product-card">
+    <img src="img (18).avif" alt="">
+    <h4>Richard Mille RM 11-03 Watch</h4>
+    <p class="price">₹1,50,00,000 <span>₹1,70,00,000</span></p>
+    <p class="info">12% off</p>
+  </div>
+
+  <div class="product-card">
+    <img src="img (19).avif" alt="">
+    <h4>Luxury Watch</h4>
+    <p class="price">₹19,99,999.99 <span>₹19,99,999.99</span></p>
+    <p class="info">Class: Premium</p>
+  </div>
+
+  <div class="product-card">
+    <img src="img (20).avif" alt="">
+    <h4>Luxury Watch</h4>
+    <p class="price">₹19,99,999.99 <span>₹19,99,999.99</span></p>
+    <p class="info">Class: Premium</p>
+  </div>
+
+  <div class="product-card">
+    <img src="img (21).avif" alt="">
+    <h4>Luxury Watch</h4>
+    <p class="price">₹19,99,999.99 <span>₹19,99,999.99</span></p>
+    <p class="info">Class: Premium</p>
+  </div>
+
+  <div class="product-card">
+    <img src="img (22).avif" alt="">
+    <h4>Luxury Watch</h4>
+    <p class="price">₹19,99,999.99 <span>₹19,99,999.99</span></p>
+    <p class="info">Class: Premium</p>
+  </div>
+
+  <div class="product-card">
+    <img src="img (23).avif" alt="">
+    <h4>Luxury Watch</h4>
+    <p class="price">₹19,99,999.99 <span>₹19,99,999.99</span></p>
+    <p class="info">Class: Premium</p>
+    </div>
+
+    <div class="product-card">
+    <img src="img (24).avif" alt="">
+    <h4>Luxury Watch</h4>
+    <p class="price">₹19,99,999.99 <span>₹19,99,999.99</span></p>
+    <p class="info">Class: Premium</p>
+    </div>
+
+    <div class="product-card">
+    <img src="img (25).avif" alt="">    
+    <h4>Luxury Watch</h4>
+    <p class="price">₹19,99,999.99 <span>₹19,99,999.99</span></p>  
+    <p class="info">Class: Premium</p>
+    </div>
+    <div class="product-card">
+    <img src="img (26).avif" alt="">    
+    <h4>Luxury Watch</h4>
+    <p class="price">₹19,99,999.99 <span>₹19,99,999.99</span></p>
+    <p class="info">Class: Premium</p>
+    </div>
+    <div class="product-card">
+    <img src="img (27).avif" alt="">    
+    <h4>Luxury Watch</h4>
+    <p class="price">₹19,99,999.99 <span>₹19,99,999.99</span></p>
+    <p class="info">Class: Premium</p>
+    </div>
+    <div class="product-card">
+    <img src="img (28).avif" alt="">
+    <h4>Luxury Watch</h4>
+    <p class="price">₹19,99,999.99 <span>₹19,99,999.99</span></p>
+    <p class="info">Class: Premium</p>
+    </div>
+    <div class="product-card">
+    <img src="img (29).avif" alt="">
+    <h4>Luxury Watch</h4>
+    <p class="price">₹19,99,999.99 <span>₹  19,99,999.99</span></p>     
+    <p class="info">Class: Premium</p>
+    </div>
+    <div class="product-card">  
+        <img src="img (30).avif" alt="">
+    <h4>Luxury Watch</h4>   
+    <p class="price">₹19,99,999.99 <span>₹19,99,999.99</span></p>
+    <p class="info">Class: Premium</p>
+    </div>
+    <div class="product-card">
+    <img src="img (31).avif" alt="">
+    <h4>Luxury Watch</h4>
+    <p class="price">₹19,99,999.99 <span>₹19,99,999.99</span></p>
+    <p class="info">Class: Premium</p>
+    </div>
+    <div class="product-card">
+    <img src="img (32).avif" alt="">
+    <h4>Luxury Watch</h4>
+    <p class="price">₹19,99,999.99 <span>₹19,99,999.99</span></p>
+    <p class="info">Class: Premium</p>
+    </div>
+    <div class="product-card">
+    <img src="img (33).avif" alt="">
+    <h4>Luxury Watch</h4>
+    <p class="price">₹19,99,999.99 <span>₹19,99,999.99</span></p>
+    <p class="info">Class: Premium</p>
+    </div>
+    <div class="product-card">
+    <img src="img (34).avif" alt="">
+    <h4>Luxury Watch</h4>
+    <p class="price">₹19,99,999.99 <span>₹19,99,999.99</span></p>
+    <p class="info">Class: Premium</p>
+    </div>
+    <div class="product-card">
+    <img src="img (35).avif" alt="">   
+    <h4>Luxury Watch</h4>
+    <p class="price">₹19,99,999.99 <span>₹19,99,999.99</span></p>
+    <p class="info">Class: Premium</p>
+    </div>
+    <div class="product-card">
+    <img src="img (36).avif" alt="">
+    <h4>Luxury Watch</h4>
+    <p class="price">₹19,99,999.99 <span>₹19,99,999.99</span></p>
+    <p class="info">Class: Premium</p>
+    </div>
+    <div class="product-card">
+    <img src="img (37).avif" alt="">
+    <h4>Luxury Watch</h4>
+    <p class="price">₹19,99,999.99 <span>₹19,99,999.99</span></p>
+    <p class="info">Class: Premium</p>
+    </div>
+    <div class="product-card">
+    <img src="img (38).avif" alt="">
+    <h4>Luxury Watch</h4>
+    <p class="price">₹19,99,999.99 <span>₹19,99,999.99</span></p>
+    <p class="info">Class: Premium</p>
+    </div>
+    <div class="product-card">
+    <img src="img (39).avif" alt="">    
+    <h4>Luxury Watch</h4>
+    <p class="price">₹19,99,999.99 <span>₹19,99,999.99</span></p>
+    <p class="info">Class: Premium</p>
+    </div>
+    <div class="product-card">
+    <img src="img (40).avif" alt="">
+    <h4>Luxury Watch</h4>
+    <p class="price">₹19,99,999.99 <span>₹19,99,999.99</span></p>
+    <p class="info">Class: Premium</p>
+    </div>
+    <div class="product-card">
+    <img src="img (41).avif" alt="">
+    <h4>Luxury Watch</h4>
+    <p class="price">₹19,99,999.99 <span>₹19,99,999.99</span></p>
+    <p class="info">Class: Premium</p>
+    </div>
+    <div
+    class="product-card">
+    <img src="img (42).avif" alt="">
+    <h4>Luxury Watch</h4>
+    <p class="price">₹19,99,999.99 <span>₹19,99,999.99</span></p>
+    <p class="info">Class: Premium</p>
+    </div>
+    <div class="product-card">
+    <img src="img (43).avif" alt="">
+    <h4>Luxury Watch</h4>
+    <p class="price">₹19,99,999.99 <span>₹19,99,999.99</span></p>
+    <p class="info">Class: Premium</p>
+    </div>
+    <div class="product-card">
+    <img src="img (44).avif" alt="">
+    <h4>Luxury Watch</h4>
+    <p class="price">₹19,99,999.99 <span>₹19,99,999.99</span></p>
+    <p class="info">Class: Premium</p>
+    </div>
+    <div class="product-card"> 
+    <img src="img (45).avif" alt="">
+    <h4>Luxury Watch</h4>
+    <p class="price">₹19,99,999.99 <span>₹19,99,999.99</span></p>
+    <p class="info">Class: Premium</p>
+    </div>
+    <div class="product-card">
+    <img src="img (46).avif" alt="">
+    <h4>Luxury Watch</h4>
+    <p class="price">₹19,99,999.99 <span>₹19,99,999.99</span></p>
+    <p class="info">Class: Premium</p>
+    </div>
+    <div class="product-card">
+    <img src="img (47).avif" alt="">
+    <h4>Luxury Watch</h4>
+    <p class="price">₹19,99,999.99 <span>₹19,99,999.99</span></p>
+    <p class="info">Class: Premium</p>
+    </div>
+    <div class="product-card">
+    <img src="img (48).avif" alt="">
+    <h4>Luxury Watch</h4>
+    <p class="price">₹19,99,999.99 <span>₹19,99,999.99</span></p>
+    <p class="info">Class: Premium</p>
+    </div>
+    <div class="product-card">
+    <img src="img (49).avif" alt="">    
+    <h4>Luxury Watch</h4>
+    <p class="price">₹19,99,999.99 <span>₹19,99,999.99</span></p>
+    <p class="info">Class: Premium</p>
+    </div>
+    </div>
+    <!-- <footer -->
+      <footer class="footer">
+
+  <div class="footer-item" onclick="toggleItem(this)">
+    <div class="title">
+      <span>KNOW AS THE WATCH GALLERY</span>
+      <span class="arrow">›</span>
+    </div>
+    <div class="content">
+      <p>About Us</p>
+      <p>Our Stores</p>
+      <p>Careers</p>
+    </div>
+  </div>
+
+  <div class="footer-item" onclick="toggleItem(this)">
+    <div class="title">
+      <span>TERMS & CONDITIONS</span>
+      <span class="arrow">›</span>
+    </div>
+    <div class="content">
+      <p>Privacy Policy</p>
+      <p>Return Policy</p>
+    </div>
+  </div>
+
+  <div class="footer-item" onclick="toggleItem(this)">
+    <div class="title">
+      <span>CONTACT US</span>
+      <span class="arrow">›</span>
+    </div>
+    <div class="content">
+      <p>Email: support@asthewatchgallery.com</p>
+      <p>Phone: 1800-000-000</p>
+    </div>
+  </div>
+
+  <div class="footer-item" onclick="toggleItem(this)">
+    <div class="title">
+      <span>FOLLOW US</span>
+      <span class="arrow">›</span>
+    </div>
+    <div class="content">
+      <p>Instagram</p>
+      <p>Facebook</p>
+      <p>Twitter</p>
+    </div>
+  </div>
+
+  <div class="footer-item" onclick="toggleItem(this)">
+    <div class="title">
+      <span>SUPPORT AND SERVICES</span>
+      <span class="arrow">›</span>
+    </div>
+    <div class="content">
+      <p>Warranty</p>
+      <p>Service Centers</p>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    © 2026- AS THE WATCH GALLERY. All Rights Reserved. AMAN SINGH Company Limited.
+  </div>
+
+</footer>
+
+
+
+</body>
+</html>

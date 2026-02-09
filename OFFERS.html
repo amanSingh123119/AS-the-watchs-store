@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>50 Products</title>
+
+  <!-- FIXED CSS FILE NAME -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+<!-- HEADER -->
+<header class="header">
+  <div class="header-left">
+    <span class="menu">☰</span>
+    <span class="logo">AS</span>
+    <small>THE WATCH GALLERY</small>
+  </div>
+
+  <div class="header-right">
+    <a href="search.html">🔍</a>
+    <a href="wishlist.html">♡</a>
+    <a href="cart.html">👜</a>
+  </div>
+</header>
+
+<!-- CATEGORY NAV -->
+<nav class="category-nav">
+  <a href="./.html" class="active">HOME</a>
+  <a href="ALL.html">ALL</a>
+  <a href="MEN.html">MEN</a>
+  <a href="WOMEN.html">WOMEN</a>
+  <a href="OFFERS.html">OFFERS</a>
+</nav>
+  <section class="watch-section daydate">
+    <div class="content1">
+      <h1>Zenith Prime</h1>
+      <p>Zenith Prime is designed for achievers. With precise detailing and a confident silhouette, it represents ambition and control. A perfect companion for those who value focus, time, and progress.</p>
+      <a href="#">Discover more →</a>
+    </div>
+    <div class="image">
+      <img src="watch.png" alt="Day Date Watch">
+    </div>
+  </section>
+
+  <section class="watch-section skydwelller">
+    <div class="content1">
+      <h1>Lunaris Blue</h1>
+      <p>Lunaris Blue captures the calm depth of the night sky. Its rich blue dial paired with sleek metal detailing creates a striking contrast. Elegant, smooth, and eye-catching, it’s made for moments that matter.</p>
+      <a href="#">Discover more →</a>
+    </div>
+    <div class="image">
+      <img src="skywelller.jpg" alt="skydwelller">
+
+    </div>
+  </section>
+  <section class="watch-section skyweller">
+    <div class="content1">
+      <h1>Arion Steel</h1>
+      <p>Arion Steel reflects strength, durability, and modern design. The metallic finish and balanced dial give it a powerful yet polished personality. Ideal for those who want a bold watch that feels effortless on the wrist.</p>
+      <a href="#">Discover more →</a>
+    </div>
+    <div class="image">
+      <img src="skydweller.jpg" alt="skyddweller">
+
+    </div>
+  </section>
+  <section class="watch-section skydweller">
+    <div class="content1">
+      <h1>Noir Edge</h1>
+      <p>Noir Edge is crafted for the modern minimalist. Its dark tones and sharp detailing create a mysterious yet confident look. This watch doesn’t follow trends—it defines them.</p>
+      <a href="#">Discover more →</a>
+    </div>
+    <div class="image">
+      <img src="skyweller.jpg" alt="skydweller">
+
+    </div>
+  </section>
+  <section class="watch-section skydwellller">
+    <div class="content1">
+      <h1>Velterix Classic</h1>
+      <p>
+Veltrix Classic is timeless in every sense. With a clean dial, slim case, and elegant strap, it complements both formal suits and everyday style. It’s a watch for people who believe true luxury lies in simplicity.</p>
+      <a href="#">Discover more →</a>
+    </div>
+    <div class="image">
+      <img src="skywellller.jpg" alt="skydwellller">
+
+    </div>
+  </section>
+  <section class="watch-section ladydatejust">
+    <div class="content1">
+      <h1>Aurex Classic</h1>
+      <p>Aurex Chrono blends bold engineering with refined elegance. Its detailed dial and confident design make it perfect for those who value precision and presence. Built to stand out without shouting, this watch is power wrapped in sophistication.</p>
+      <a href="#">Discover more →</a>
+    </div>
+    <div class="image">
+      <img src="ladydatejust.jpg" alt="Lady Datejust Watch">
+    </div>
+  </section>
+  <!-- java script not now but still use it  -->
+   
+<!-- FOOTER -->
+<footer class="footer">
+
+  <div class="footer-item" onclick="toggleItem(this)">
+    <div class="title">
+      <span>KNOW AS THE WATCH GALLERY</span>
+      <span class="arrow">›</span>
+    </div>
+    <div class="content">
+      <p>About Us</p>
+      <p>Our Stores</p>
+      <p>Careers</p>
+    </div>
+  </div> 
+
+  <div class="footer-item" onclick="toggleItem(this)">
+    <div class="title">
+      <span>TERMS & CONDITIONS</span>
+      <span class="arrow">›</span>
+    </div>
+    <div class="content">
+      <p>Privacy Policy</p>
+      <p>Return Policy</p>
+    </div>
+  </div>
+
+  <div class="footer-item" onclick="toggleItem(this)">
+    <div class="title">
+      <span>CONTACT US</span>
+      <span class="arrow">›</span>
+    </div>
+    <div class="content">
+      <p>Email: support@asthewatchgallery.com</p>
+      <p>Phone: 1800-000-000</p>
+    </div>
+  </div>
+
+  <div class="footer-item" onclick="toggleItem(this)">
+    <div class="title">
+      <span>FOLLOW US</span>
+      <span class="arrow">›</span>
+    </div>
+    <div class="content">
+      <p>Instagram</p>
+      <p>Facebook</p>
+      <p>Twitter</p>
+    </div>
+  </div>
+
+  <div class="footer-item" onclick="toggleItem(this)">
+    <div class="title">
+      <span>SUPPORT AND SERVICES</span>
+      <span class="arrow">›</span>
+    </div>
+    <div class="content">
+      <p>Warranty</p>
+      <p>Service Centers</p>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    © 2026 – AS THE WATCH GALLERY. All Rights Reserved. Aman Singh Company Limited.
+  </div>
+
+</footer>
+ <script>
+  function toggleItem(item) {
+    item.classList.toggle("active");
+  } 
+</script>
+<script>const cards = document.querySelectorAll('.fade-up');
+
+const observer = new IntersectionObserver(entries => {
+  entries.forEach(entry => {
+    if (entry.isIntersecting) {
+      entry.target.classList.add('show');
+    }
+  });
+}, { threshold: 0.3 });
+
+cards.forEach(card => observer.observe(card));
+</script>
+</body>
+</html>
